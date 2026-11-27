@@ -1,0 +1,12 @@
+{
+  "name": "01-turismo-mean-fullstack",
+  "version": "1.0.0",
+  "description": "Turismo MEAN — Plataforma Full-Stack de Destinos de Colombia",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs"
+  },
+  "author": "Fredy Leonardo Martinez Galeano <fredymartinezquinto@hotmail.com>",
+  "license": "MIT"
+}
