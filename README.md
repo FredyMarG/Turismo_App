@@ -34,8 +34,8 @@ Este proyecto cuenta con arquitectura de persistencia dual:
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/FredyMarG/01-Turismo-MEAN-FullStack.git
-cd 01-Turismo-MEAN-FullStack
+git clone https://github.com/FredyMarG/Turismo_App.git
+cd Turismo_App
 
 # 2. Iniciar la aplicación y la Base de Datos
 cd TurismoBack && npm install && npm run dev
